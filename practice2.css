@@ -1,0 +1,207 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f6fb;
+}
+
+.navbar {
+    background: white;
+    height: 64px;
+    padding: 0 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 22px;
+}
+
+.navbar h2 span {
+    color: #205bcb;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 16px;
+}
+
+button {
+    background: #205bcb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.navbar button {
+    padding: 8px 14px;
+}
+
+.container {
+    display: flex;
+    gap: 25px;
+    padding: 20px 25px;
+}
+
+.filters {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.filter-box {
+    background: white;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+}
+
+.filter-box h2 {
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+.filter-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-box h3 {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.arrow {
+    font-size: 22px;
+    color: #555;
+}
+
+.filter-box p {
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.filter-box input {
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    accent-color: #205bcb;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eeeeee;
+}
+
+.filter-btn {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.jobs {
+    flex: 1;
+    min-width: 0;
+}
+
+.job-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.job-heading h2 {
+    font-size: 22px;
+}
+
+.job-heading p {
+    font-size: 16px;
+}
+
+.job-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-left: 5px solid #205bcb;
+}
+
+.job2 {
+    border-left-color: #50a77d;
+}
+
+.job3 {
+    border-left-color: #205bcb;
+}
+
+.job-info h2 {
+    font-size: 21px;
+    margin: 0 0 7px;
+}
+
+.job-info p {
+    font-size: 16px;
+    margin: 0;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.tag {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.blue {
+    background: #e2ebfa;
+    color: #24436b;
+}
+
+.green {
+    background: #d6f2e7;
+    color: #245b43;
+}
+
+.yellow {
+    background: #fdebc0;
+    color: #6b5420;
+}
+
+
+.job-action {
+    text-align: right;
+}
+
+.job-action h2 {
+    font-size: 21px;
+    margin: 0 0 8px;
+}
+
+.job-action p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.job-action button {
+    padding: 8px 25px;
+    font-size: 15px;
+}
