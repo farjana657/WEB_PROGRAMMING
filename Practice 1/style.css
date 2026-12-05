@@ -1,0 +1,50 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+div {
+    width: 200px;
+    height: 100vh;
+    background-color: lightblue;
+}
+
+h3 {
+    padding: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 10px;
+}
+
+li {
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+/* body{
+    margin: 0;
+
+}
+.sidebar{
+    background-color: lightblue;
+    width: 200px;
+    height: 100vh;
+}
+a{
+    text-decoration: none;
+}
+li{
+    padding: 10px;
+}
+ul{
+    padding: 10px;
+}
+h3{
+    padding: 10px;
+} */

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Form</title>
+
+</head>
+<body>
+    <h3>Registration Form</h3>
+    <form>
+        <div>
+            <label for="Fullname">Fullname:</label>
+            <input type="text" name="Fullname" id="Fullname" placeholder="Farjana Akter Prema" required> 
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="farjana123@gmail.com">
+        </div>
+        <div>
+            <label for="Password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="*******">
+        </div>
+             <div>
+            <label for="dob">Date of birth:</label>
+            <input type="date" name="dob" id="dob">
+        </div>
+             <div>
+            <label for="image">Choose Your image:</label>
+            <input type="file" name="image" id="image" >
+        </div>
+        <div>
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" id="gender" value="male" checked >Male  
+               <input type="radio" name="gender" id="gender" value="female"  >Female  
+                  <input type="radio" name="gender" id="gender" value="others"  >Others
+        </div>
+        <div>
+            <label for="Country"> Country:</label>
+            <input type="checkbox" name="Country" id="country" value="country"> Bangladesh
+             <input type="checkbox" name="Country" id="country" value="country"> Nepal
+              <input type="checkbox" name="Country" id="country" value="country"> Rasia
+
+        </div>
+        <div>
+            <label for="Department">Department:</label>
+            <select>
+                <option value="CSE">CSE</option>
+                   <option value="bba" selected>BBA</option>
+                      <option value="eee">EEE</option>
+                         <option value="llb">LLB</option>
+                        
+            </select>
+        
+        </div>
+        <div>
+            <label for="message">Message:</label> <br>
+            <textarea cols="10" rows="10"></textarea>
+        </div>
+        <div>
+            <!-- <button>Register</button> -->
+             <input type="submit" value="Register">
+               <input type="reset" value="Clear">
+        </div>
+        </div>
+    </form>
+    
+</body>
+</html>
